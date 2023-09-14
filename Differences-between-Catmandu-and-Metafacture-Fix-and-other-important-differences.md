@@ -1,5 +1,11 @@
 The issue label [conformToCatmandu](https://github.com/metafacture/metafacture-fix/issues?q=is%3Aissue+is%3Aopen+label%3AconformToCatmandu) highlights differences that need to be fixed. 
 
+- Some Catmandu functions are not supported yet:
+`assoc`, `diassoc`, `compact`, 
+
+- Some new function exists that are not part of Catmandu
+
+- Due to the difference between encoding/decoding of JSON/YAML by MF. Arrays need to have an arrayMarker if they should be transformed into an array or source paths are arrays.
 - Indexing of array/repeatable fields: Catmandu starts with 0, Fix starts with 1 due to JsonDecoder.
 - embedded fix in catmandu commands can be separated by `;`
 - when transforming to yaml from marc catmandu shows the hidden `_id` by default too, metafacture does not, only if you use a fix (`copy_field("_id", "_id"`) 
