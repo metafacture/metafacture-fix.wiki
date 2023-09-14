@@ -1,7 +1,7 @@
 The issue label [conformToCatmandu](https://github.com/metafacture/metafacture-fix/issues?q=is%3Aissue+is%3Aopen+label%3AconformToCatmandu) highlights differences that need to be fixed. 
 
 - Some Catmandu functions are not supported yet:
-`assoc`, `diassoc`, `compact`, 
+`assoc`, `diassoc`, `compact`,`uri_decode`
 
 - Some new function exists that are not part of Catmandu
 
@@ -13,3 +13,4 @@ The issue label [conformToCatmandu](https://github.com/metafacture/metafacture-f
 - Marc handling in MF and Catmandu are completly different. MF: Leader-Element, XXX+Indicies = Toplevel elements, Subfilds=> Subfields, difficulties are created by repeated subfields, Catmandu: _id, array-in-array, unclear structure) (MF has an advantage here. MF: uses generic fix, Catmandu: uses its special Marc-Fix.)
 - `do list(path:"...", "var":"...)` in MF Fix the `var`-attribute needs to be in `"` due to x text in catmandu not
 - `substring`-function does not define start and end index but start and number of signs.
+- with the FLUX commands `list-fix-paths` and `list-fix-values` MF provides an easy way to get an overview over the records
