@@ -14,3 +14,4 @@ The issue label [conformToCatmandu](https://github.com/metafacture/metafacture-f
 - `do list(path:"...", "var":"...)` in MF Fix the `var`-attribute needs to be in `"` due to x text in catmandu not
 - `substring`-function does not define start and end index but start and number of signs.
 - with the FLUX commands `list-fix-paths` and `list-fix-values` MF provides an easy way to get an overview over the records
+- boolean values for options in MF Fix are stated as string-values e.g. "true" differently to catmandu where they use the numeric `1`
