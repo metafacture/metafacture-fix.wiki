@@ -10,3 +10,11 @@ It's good habit to use semantic versioning in release numbers `A`.`B`.`C`, i.e. 
 1. Increment version number, append `-SNAPSHOT` version suffix in `build.gradle` and commit ("Move version to <VERSION+1>-SNAPSHOT after <VERSION> release")
 1. Push: `git push --tags origin master`
 1. [Create release from tag](https://github.com/metafacture/metafacture-fix/tags), attach runner distribution
+
+## Update flux-commands
+Download the latest runner: https://github.com/metafacture/metafacture-fix/releases
+Unzip the downloaded metafix-runner distribution to run the runner without arguments:`./bin/metafix-runner`
+Incorporate https://github.com/metafacture/metafacture-documentation/pull/24 (this should be automated).
+
+## Inform customers
+Update: [blog](https://blog.metafacture.org/); [mail](https://lists.dnb.de/pipermail/metafacture/); [mastodon](https://openbiblio.social/@metafacture)
