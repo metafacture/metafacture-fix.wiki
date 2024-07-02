@@ -10,7 +10,7 @@ It's good habit to use semantic versioning in release numbers `A`.`B`.`C`, i.e. 
 1. Create runner distribution: `./gradlew distZip`
 1. [Publish](https://github.com/metafacture/metafacture-fix/blob/master/.github/workflows/publish.yml): `git switch publish && git merge --ff-only master && git push origin publish && git switch master`
 1. Increment version number, append `-SNAPSHOT` version suffix in `build.gradle`, commit ("Move version to A.B.C+1-SNAPSHOT after A.B.C release") and push to master
-1. Push: `git push --tags origin master`
+1. Push tags: `git push --tags origin master`
 1. [Create release from tag](https://github.com/metafacture/metafacture-fix/tags), attach runner distribution
 
 ## Update flux-commands
