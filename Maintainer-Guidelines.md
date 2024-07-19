@@ -16,7 +16,7 @@ It's good habit to use semantic versioning in release numbers `A`.`B`.`C`, i.e. 
 ## Update flux-commands
 Download the latest runner: https://github.com/metafacture/metafacture-fix/releases .
 Unzip the downloaded metafix-runner distribution. Run the runner in the proper directory without arguments:`./metafix-runner/build/distributions/metafix-runner-1.0.0/bin/metafix-runner` (note that the links will only generated if the git repo [metafacture-documentation](https://github.com/metafacture/metafacture-documentation) is checked out and the file `linksAndExamples.tsv` is accessible via `../linksAndExamples.tsv`).   
-Modify the generated output (i.e. the header) and commit it to `https://github.com/metafacture/metafacture-documentation/blob/master/docs/flux/flux-commands.md`.
+Modify the generated output (i.e. the header) and commit it to http://metafacture.github.io/metafacture-documentation/docs/flux/flux-commands.html.
 
 ## Inform customers
 Update: [blog](https://blog.metafacture.org/); [mail](https://lists.dnb.de/pipermail/metafacture/); [mastodon](https://openbiblio.social/@metafacture)
