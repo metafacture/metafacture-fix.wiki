@@ -8,7 +8,7 @@ It's good habit to use semantic versioning in release numbers `A`.`B`.`C`, i.e. 
 1. `git add build.gradle; git commit`. Message "Publish $VERSION from master branch")
 1. `git tag -s $VERSION`. Message `Release $VERSION`.
 1. Create runner distribution: `./gradlew distZip`
-1. [Only for publishing release candidates (?! Oherwise a "Received status code 409 from server: Conflict" appears):](https://github.com/metafacture/metafacture-fix/blob/master/.github/workflows/publish.yml): `git switch publish && git merge --ff-only master && git push origin publish && git switch master`
+1. [Only for publishing release candidates (?! Oherwise a "Received status code 409 from server: Conflict" appears):](https://github.com/metafacture/metafacture-fix/blob/master/.github/workflows/publish.yml): `git branch -D  publish; git co -b publish && git merge --ff-only master && git push origin publish && git switch master`
 1. Increment version number, append `-SNAPSHOT` version suffix in `build.gradle`, commit ("Move version to A.B.C+1-SNAPSHOT after A.B.C release") and push to master
 1. Push tags: `git push --tags origin master`
 1. [Only for a full release: create release from tag](https://github.com/metafacture/metafacture-fix/tags), attach runner distribution
