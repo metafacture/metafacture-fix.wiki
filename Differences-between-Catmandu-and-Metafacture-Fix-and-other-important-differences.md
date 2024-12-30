@@ -1,4 +1,4 @@
-- The issue label [conformToCatmandu](https://github.com/metafacture/metafacture-fix/issues?q=is%3Aissue+is%3Aopen+label%3A"Conform+To+Catmandu") highlights differences that need to be fixed. 
+- The issue label [Conform To Catmandu](https://github.com/metafacture/metafacture-fix/issues?q=is%3Aissue+is%3Aopen+label%3A"Conform+To+Catmandu") highlights differences that need to be fixed. 
 
 - Some Catmandu functions are not supported yet:
 `assoc`, `diassoc`, `compact`,`uri_decode`
